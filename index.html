@@ -100,10 +100,10 @@
                 <!-- Legs -->
                 <g stroke="#FF9800" stroke-width="4">
                     <path id="leg-1" d="M 160 190 L 188 211" fill="none"/>
-                    <path id="foot-1" d="M 188 211 l -5 5 h 10 l -5 -5 Z" fill="#FF9800"/>
+                    <path id="foot-1" d="M 188 211 l -7 7 h 14 l -7 -7 Z" fill="#FF9800"/>
                     
                     <path id="leg-2" d="M 160 185 L 148 191" fill="none"/>
-                    <path id="foot-2" d="M 148 191 l 5 -5 v 10 l -5 -5 Z" fill="#FF9800"/>
+                    <path id="foot-2" d="M 148 191 l 7 -7 v 14 l -7 -7 Z" fill="#FF9800"/>
                 </g>
 
                 <!-- Head -->
@@ -167,11 +167,11 @@
             gsap.ticker.add(() => {
                 const p1Pos = getPedalCenter(pedal1);
                 leg1.setAttribute('d', `M 160 190 L ${p1Pos.x} ${p1Pos.y}`);
-                foot1.setAttribute('transform', `translate(${p1Pos.x}, ${p1Pos.y}) rotate(15) translate(${-188}, ${-211})`);
+                foot1.setAttribute('transform', `translate(${p1Pos.x - 188}, ${p1Pos.y - 211})`);
 
                 const p2Pos = getPedalCenter(pedal2);
                 leg2.setAttribute('d', `M 160 185 L ${p2Pos.x} ${p2Pos.y}`);
-                foot2.setAttribute('transform', `translate(${p2Pos.x}, ${p2Pos.y}) rotate(15) translate(${-148}, ${-191})`);
+                foot2.setAttribute('transform', `translate(${p2Pos.x - 148}, ${p2Pos.y - 191})`);
             });
         });
     </script>
