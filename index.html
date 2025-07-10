@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pelican on a Bicycle</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #e0f7fa;
+        }
+        svg {
+            width: 90%;
+            max-width: 700px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+        <!-- Background elements -->
+        <circle cx="80" cy="70" r="30" fill="#FFEB3B" />
+        <path d="M -10,90 Q 50,70 100,95 T 200,85 T 300,100 T 410,90" fill="#4CAF50" stroke="#388E3C" stroke-width="2" />
+        <path d="M -10,120 Q 60,100 110,125 T 210,115 T 310,130 T 410,120" fill="#66BB6A" stroke="#4CAF50" stroke-width="2" />
+
+        <!-- Bicycle -->
+        <g id="bicycle" stroke="#333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Wheels -->
+            <g id="rear-wheel">
+                <circle cx="100" cy="220" r="35" fill="#FFFDE7" stroke-width="3"/>
+                <circle cx="100" cy="220" r="4" fill="#616161"/>
+            </g>
+            <g id="front-wheel">
+                 <circle cx="280" cy="220" r="35" fill="#FFFDE7" stroke-width="3"/>
+                 <circle cx="280" cy="220" r="4" fill="#616161"/>
+            </g>
+
+            <!-- Frame -->
+            <g id="bike-frame" stroke="#03A9F4" stroke-width="5">
+                <path d="M 100 220 -- L 165 200 -- L 120 140 -- Z" fill="#81D4FA" fill-opacity="0.7"/>
+                <path d="M 120 140 L 250 150"/>
+                <path d="M 165 200 L 250 150"/>
+                <path d="M 250 150 L 280 220"/>
+            </g>
+
+            <!-- Seat -->
+            <path d="M 120 140 v -10" />
+            <path d="M 105 130 h 30 l -15 -10 z" fill="#795548"/>
+
+            <!-- Handlebars -->
+            <path d="M 250 150 l -10 -20 c -10 -10 -30 -10 -40 0" fill="none"/>
+
+            <!-- Pedals and Crank -->
+            <g id="crankset">
+                <line x1="165" y1="200" x2="185" y2="210" />
+                <rect x="182" y="208" width="12" height="6" rx="2" fill="#616161"/>
+                <line x1="165" y1="200" x2="145" y2="190" />
+                <rect x="142" y="188" width="12" height="6" rx="2" fill="#616161"/>
+                <circle cx="165" cy="200" r="6" fill="#616161" stroke="white" stroke-width="1"/>
+            </g>
+        </g>
+
+        <!-- Pelican -->
+        <g id="pelican" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Body -->
+            <path d="M 130 190 C 100 120, 180 80, 220 110 C 260 140, 200 220, 130 190 Z" fill="white"/>
+            
+            <!-- Wing -->
+            <path d="M 180 140 C 220 120, 250 130, 240 155 C 230 180, 190 170, 180 140 Z" fill="white"/>
+
+            <!-- Legs -->
+            <g stroke="#FF9800" stroke-width="4" fill="#FF9800">
+                <path d="M 155 188 l 25 20" fill="none"/>
+                <path d="M 180,208 l -5,5 h 10 l -5,-5 z" />
+                <path d="M 150 185 l -5 -5" fill="none"/>
+                <path d="M 145,180 l 5,-5 v 10 l -5,-5 z" />
+            </g>
+
+            <!-- Head -->
+            <path d="M 215 95 C 205 75, 230 60, 250 75 C 270 90, 255 115, 235 118 C 220 120, 225 110, 215 95 Z" fill="white" />
+            
+            <!-- Head feathers -->
+            <path d="M 225 70 q 5 -10 10 0" fill="none" stroke-width="1.5"/>
+            <path d="M 230 68 q 5 -10 8 0" fill="none" stroke-width="1.5"/>
+            
+            <!-- Eye -->
+            <circle cx="245" cy="88" r="4" fill="black"/>
+            <circle cx="246" cy="87" r="1.5" fill="white"/>
+            
+            <!-- Beak -->
+            <path d="M 250 95 C 290 100, 320 140, 270 150 C 240 155, 245 105, 250 95 Z" fill="#FFC107"/>
+        </g>
+    </svg>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
